@@ -47,8 +47,12 @@
 # theme = Aurora
 
 
+# 让多余的空白像素均匀分布在四周，不再让底部留一大块
+window-padding-balance = true
 
-
+# 也可以适当保留一点点基础边距（比如 5 像素），看起来更精致
+window-padding-x = 5
+window-padding-y = 5
 
 # --- 字体与显示 ---
 font-family = "JetBrainsMono Nerd Font"
