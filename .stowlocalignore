@@ -1,0 +1,8 @@
+# 当你在某个软件的配置包里运行 stow 命令时，Stow 默认会把你这个包目录下的所有文件和文件夹都软链接到目标位置（比如 $HOME）。
+# 但有时候，有些文件你只想留在 dotfiles 仓库里，不想被链接出去，这时候就需要用到 .stowlocalignore 了。
+# 运行 stow 命令的时候会跳过下面文件
+
+\.DS_Store
+README.md
+LICENSE
+setup\.sh
