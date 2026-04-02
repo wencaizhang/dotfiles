@@ -1,0 +1,10 @@
+*~
+.DS_Store
+.svn/
+node_modules/
+*.zip
+
+mobilechecking_shenneng/
+work_order_shenneng/
+work_ticket_shenneng/
+mobile_overhaul
